@@ -1,0 +1,14 @@
+
+{
+    "name": "library-exam",
+    "version": "1.0.0",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "dependencies": {
+        "express": "^5.1.0",
+        "pg": "^8.13.0",
+        "dotenv": "^16.4.0",
+        "cors": "^2.8.5"
+    }
+}
